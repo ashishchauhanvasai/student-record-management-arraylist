@@ -8,6 +8,7 @@ public class Student {
 	private double marks;
 
 	//Getter && Setter Methods for the fields
+	//it will help to set the private properties
 	public int getRollNumber() {
 		return rollNumber;
 	}
